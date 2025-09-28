@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* Theme CSS Custom Properties - White, Black, Navy Blue */
+:root {
+  --color-primary: #000000;        /* Black */
+  --color-secondary: #ffffff;      /* White */
+  --color-background: #ffffff;     /* White background */
+  --color-surface: #f8f9fa;        /* Light gray surface */
+  --color-muted: #6b7280;          /* Gray text */
+  --color-border: #e5e7eb;         /* Light border */
+  --color-accent: #1e3a8a;         /* Navy blue */
+  --color-success: #10b981;        /* Green */
+  --color-warning: #f59e0b;        /* Orange */
+  --color-error: #ef4444;          /* Red */
+}
+
+.dark {
+  --color-primary: #ffffff;        /* White */
+  --color-secondary: #000000;      /* Black */
+  --color-background: #000000;     /* Black background */
+  --color-surface: #1a1a1a;        /* Dark gray surface */
+  --color-muted: #9ca3af;          /* Light gray text */
+  --color-border: #374151;         /* Dark border */
+  --color-accent: #3b82f6;         /* Lighter navy blue for dark mode */
+}
+
+/* Override Tailwind colors to use CSS custom properties */
+.text-primary { color: var(--color-primary) !important; }
+.text-secondary { color: var(--color-secondary) !important; }
+.text-muted { color: var(--color-muted) !important; }
+.text-accent { color: var(--color-accent) !important; }
+.text-success { color: var(--color-success) !important; }
+.text-warning { color: var(--color-warning) !important; }
+.text-error { color: var(--color-error) !important; }
+
+.bg-primary { background-color: var(--color-primary) !important; }
+.bg-secondary { background-color: var(--color-secondary) !important; }
+.bg-background { background-color: var(--color-background) !important; }
+.bg-surface { background-color: var(--color-surface) !important; }
+.bg-accent { background-color: var(--color-accent) !important; }
+.bg-success { background-color: var(--color-success) !important; }
+.bg-warning { background-color: var(--color-warning) !important; }
+.bg-error { background-color: var(--color-error) !important; }
+
+.border-primary { border-color: var(--color-primary) !important; }
+.border-secondary { border-color: var(--color-secondary) !important; }
+.border-border { border-color: var(--color-border) !important; }
+.border-accent { border-color: var(--color-accent) !important; }
+.border-success { border-color: var(--color-success) !important; }
+.border-warning { border-color: var(--color-warning) !important; }
+.border-error { border-color: var(--color-error) !important; }
+
+/* Ring colors */
+.ring-primary { --tw-ring-color: var(--color-primary) !important; }
+.ring-secondary { --tw-ring-color: var(--color-secondary) !important; }
+.ring-accent { --tw-ring-color: var(--color-accent) !important; }
+
+/* Smooth theme transitions */
+* {
+  transition: color 0.3s ease-in-out, background-color 0.3s ease-in-out, border-color 0.3s ease-in-out;
+}
